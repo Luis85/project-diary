@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-30",
-  "captured_at": "2026-11-30T15:18:23.531Z",
-  "completed_at": "2026-11-30T15:19:03.986Z",
+  "snapshot_date": "2026-12-01",
+  "captured_at": "2026-12-01T06:48:09.119Z",
+  "completed_at": "2026-12-01T06:48:46.117Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -2221,6 +2221,19 @@
         },
         "recent_events": [
           {
+            "id": "21755674184",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-11-30T16:42:54Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7285112208",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "21647956862",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2336,19 +2349,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/product-engineering/issues/4",
             "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "28394688710",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T19:18:26Z",
-            "action": null,
-            "ref": "codex/release-0.1.1",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
           }
         ]
       }
@@ -2423,8 +2423,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-11-30T08:17:57Z",
-      "size_kb": 966,
+      "pushed_at": "2026-11-30T15:19:05Z",
+      "size_kb": 970,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2439,12 +2439,12 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "18c47155d123492a0525b4edb05c6a62ea2d4149",
-          "url": "https://github.com/Luis85/project-diary/commit/18c47155d123492a0525b4edb05c6a62ea2d4149",
-          "message": "chore(data): update GitHub diary 2026-11-29",
+          "sha": "a638db01440bc62e2e6fdd7f8044e9c9922abf01",
+          "url": "https://github.com/Luis85/project-diary/commit/a638db01440bc62e2e6fdd7f8044e9c9922abf01",
+          "message": "chore(data): update GitHub diary 2026-11-30",
           "author": "github-actions[bot]",
-          "authored_at": "2026-11-29T13:17:52Z",
-          "committed_at": "2026-11-29T13:17:52Z"
+          "authored_at": "2026-11-30T15:19:04Z",
+          "committed_at": "2026-11-30T15:19:04Z"
         },
         "latest_release": null,
         "recent_events": [
@@ -3161,8 +3161,8 @@
       "disabled": false,
       "created_at": "2026-11-15T09:57:05Z",
       "updated_at": "2026-11-23T20:17:17Z",
-      "pushed_at": "2026-11-30T14:48:13Z",
-      "size_kb": 34529,
+      "pushed_at": "2026-11-30T15:29:02Z",
+      "size_kb": 34773,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -3172,7 +3172,7 @@
       "counts": {
         "stars": 1,
         "forks": 1,
-        "open_issues_and_pull_requests": 4
+        "open_issues_and_pull_requests": 5
       },
       "activity": {
         "status": "available",
@@ -3194,25 +3194,12 @@
         },
         "recent_events": [
           {
-            "id": "21743019138",
-            "type": "PullRequestEvent",
+            "id": "28781849374",
+            "type": "CreateEvent",
             "actor": "Luis85",
-            "created_at": "2026-11-30T14:48:11Z",
-            "action": "merged",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "28739615224",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-29T14:07:21Z",
+            "created_at": "2026-11-29T20:28:38Z",
             "action": null,
-            "ref": "codex/e2e-frame-navigation",
+            "ref": "codex/pbi-20-record-dispatch",
             "ref_type": "branch",
             "head": null,
             "commit_count": null,
@@ -3220,23 +3207,101 @@
             "title": null
           },
           {
-            "id": "28739255210",
+            "id": "28778838793",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-29T21:25:14Z",
+            "action": null,
+            "ref": "codex/pbi-21-escalation-review",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "28775469746",
             "type": "PushEvent",
             "actor": "Luis85",
-            "created_at": "2026-11-29T14:02:57Z",
+            "created_at": "2026-11-29T20:48:21Z",
             "action": null,
-            "ref": "refs/heads/codex/pbi-15-decision-card",
+            "ref": "refs/heads/codex/pbi-20-record-dispatch",
             "ref_type": null,
-            "head": "45b914fc5ff96c448bad790aeb6febbde9fe51a8",
+            "head": "4e6a090b8bcfb10403b111db0c09e6f55c89cdb2",
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager",
             "title": null
           },
           {
-            "id": "21741002382",
+            "id": "28772242959",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-29T18:52:22Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "de4e6ed91917ba5b5515a676d8cb09e1489b8fa7",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "28761765721",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-30T04:44:32Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "025e189b9cef9bc09a4466b2600882c4864b8135",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "28759621279",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-29T17:50:39Z",
+            "action": null,
+            "ref": "codex/pbi-18-message-bundles",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "28747754423",
+            "type": "DeleteEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-30T13:21:28Z",
+            "action": null,
+            "ref": "codex/pbi-25-week-handover",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "28744712410",
+            "type": "DeleteEvent",
+            "actor": "Luis85",
+            "created_at": "2026-11-29T14:07:49Z",
+            "action": null,
+            "ref": "codex/pbi-15-decision-card",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "21747412241",
             "type": "PullRequestEvent",
             "actor": "Luis85",
-            "created_at": "2026-11-30T14:29:04Z",
+            "created_at": "2026-11-30T15:29:05Z",
             "action": "opened",
             "ref": null,
             "ref_type": null,
@@ -3246,75 +3311,10 @@
             "title": null
           },
           {
-            "id": "21736952287",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-11-30T13:49:25Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7280414137",
-            "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "21734217149",
+            "id": "21743019138",
             "type": "PullRequestEvent",
             "actor": "Luis85",
-            "created_at": "2026-11-30T13:21:26Z",
-            "action": "merged",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "21731944695",
-            "type": "PullRequestEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-30T12:58:06Z",
-            "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "21724043272",
-            "type": "PullRequestEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-30T11:33:37Z",
-            "action": "merged",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "21708957443",
-            "type": "PullRequestEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-30T08:52:47Z",
-            "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "21704190440",
-            "type": "PullRequestEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-30T07:57:17Z",
+            "created_at": "2026-11-30T14:48:11Z",
             "action": "merged",
             "ref": null,
             "ref_type": null,
