@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-03",
-  "captured_at": "2026-12-03T12:33:40.450Z",
-  "completed_at": "2026-12-03T12:34:20.062Z",
+  "snapshot_date": "2026-12-04",
+  "captured_at": "2026-12-04T08:55:53.145Z",
+  "completed_at": "2026-12-04T08:56:35.193Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -13,7 +13,7 @@
     "events_per_repository": 10,
     "events_are_complete_history": false
   },
-  "repository_count": 44,
+  "repository_count": 45,
   "repositories": [
     {
       "id": 1043167225,
@@ -472,6 +472,51 @@
             "title": null
           }
         ]
+      }
+    },
+    {
+      "id": 1482134583,
+      "node_id": "R_kgDOWFeUNw",
+      "name": "business-operations-framework",
+      "full_name": "Luis85/business-operations-framework",
+      "owner": "Luis85",
+      "url": "https://github.com/Luis85/business-operations-framework",
+      "about": null,
+      "website": null,
+      "topics": [],
+      "language": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-12-03T12:52:08Z",
+      "updated_at": "2026-12-03T12:52:11Z",
+      "pushed_at": "2026-12-03T12:52:11Z",
+      "size_kb": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "counts": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues_and_pull_requests": 0
+      },
+      "activity": {
+        "status": "available",
+        "latest_commit": {
+          "sha": "d2938d04d05f422158e705e1f2962a93050e6433",
+          "url": "https://github.com/Luis85/business-operations-framework/commit/d2938d04d05f422158e705e1f2962a93050e6433",
+          "message": "Initial commit",
+          "author": "Luis85",
+          "authored_at": "2026-12-03T12:52:10Z",
+          "committed_at": "2026-12-03T12:52:10Z"
+        },
+        "latest_release": null,
+        "recent_events": []
       }
     },
     {
@@ -2174,8 +2219,8 @@
       "disabled": false,
       "created_at": "2026-11-22T14:01:59Z",
       "updated_at": "2026-11-26T16:23:35Z",
-      "pushed_at": "2026-11-26T19:51:33Z",
-      "size_kb": 10330,
+      "pushed_at": "2026-12-03T12:57:42Z",
+      "size_kb": 10653,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2185,7 +2230,7 @@
       "counts": {
         "stars": 0,
         "forks": 0,
-        "open_issues_and_pull_requests": 1
+        "open_issues_and_pull_requests": 3
       },
       "activity": {
         "status": "available",
@@ -2206,6 +2251,110 @@
           "published_at": "2026-11-26T19:51:33Z"
         },
         "recent_events": [
+          {
+            "id": "22242126510",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-04T08:15:21Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7405704103",
+            "title": "Nightly mutation run failed"
+          },
+          {
+            "id": "29086156019",
+            "type": "CreateEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:14Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/dev-tooling-2cab066383",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134458205",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:43Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134453849",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:43Z",
+            "action": "opened",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134452565",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:43Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134411596",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:15Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134408888",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:15Z",
+            "action": "opened",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "22134407536",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-03T12:57:15Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
           {
             "id": "22094511280",
             "type": "IssueCommentEvent",
@@ -2231,110 +2380,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7330535767",
             "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "21755674184",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-11-30T16:42:54Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7285112208",
-            "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "21647956862",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-11-29T15:30:01Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7258137354",
-            "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "28561916391",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T19:18:24Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "6eb844ba38c86d5ab5ec473d76b05739a15120f8",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "28561881780",
-            "type": "CreateEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T19:01:49Z",
-            "action": null,
-            "ref": "codex/release-0.1.1",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "28549416935",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T18:50:28Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "4e9e75b0dae6c2d48b74ebc9aac9bf7f51042671",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "28542916368",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T16:23:27Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "d64eebb16ad6f9f639bc19ac9b16fc3de3c4e191",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "21584147711",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-11-28T15:31:18Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7241529408",
-            "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "28527243908",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-26T18:50:30Z",
-            "action": null,
-            "ref": "codex/community-review",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
           }
         ]
       }
@@ -2409,8 +2454,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-02T07:57:44Z",
-      "size_kb": 1011,
+      "pushed_at": "2026-12-03T12:34:21Z",
+      "size_kb": 1049,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2425,15 +2470,28 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "2120d7cd67775931dc02d8cc2a5cd1424ee4e7e1",
-          "url": "https://github.com/Luis85/project-diary/commit/2120d7cd67775931dc02d8cc2a5cd1424ee4e7e1",
-          "message": "chore(data): update GitHub diary 2026-12-02",
+          "sha": "29b612008e6e8209ece295398466b468c508ec36",
+          "url": "https://github.com/Luis85/project-diary/commit/29b612008e6e8209ece295398466b468c508ec36",
+          "message": "chore(data): update GitHub diary 2026-12-03",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-02T07:57:43Z",
-          "committed_at": "2026-12-02T07:57:43Z"
+          "authored_at": "2026-12-03T12:34:20Z",
+          "committed_at": "2026-12-03T12:34:20Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "29084363755",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-03T12:34:22Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "29b612008e6e8209ece295398466b468c508ec36",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "21705872526",
             "type": "PullRequestEvent",
@@ -2547,19 +2605,6 @@
             "ref": "refs/heads/main",
             "ref_type": null,
             "head": "40d83ab7208d446e8a4d9727b0dc9a535a55f0d5",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "27814220287",
-            "type": "PushEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-11-19T12:58:12Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "2f66cf9917be61c15fa445cd6abce834eccdbb55",
             "commit_count": null,
             "url": "https://github.com/Luis85/project-diary",
             "title": null
@@ -3147,8 +3192,8 @@
       "disabled": false,
       "created_at": "2026-11-15T09:57:05Z",
       "updated_at": "2026-11-23T20:17:17Z",
-      "pushed_at": "2026-12-03T12:27:09Z",
-      "size_kb": 35119,
+      "pushed_at": "2026-12-03T22:34:10Z",
+      "size_kb": 35737,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -3158,17 +3203,17 @@
       "counts": {
         "stars": 1,
         "forks": 1,
-        "open_issues_and_pull_requests": 4
+        "open_issues_and_pull_requests": 5
       },
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "537fc77b6304021635996b59174bbf69a93005ed",
-          "url": "https://github.com/Luis85/weg-manager/commit/537fc77b6304021635996b59174bbf69a93005ed",
-          "message": "feat(calendar): export reviewed all-day snapshots (#110)\n\nExport one reviewed all-day calendar event from a matter or to-do. Preserve the event identity across date changes and document the local ICS contract.",
+          "sha": "182bc8d3e64de8036e6c35e3f57ebb3e9d21b96d",
+          "url": "https://github.com/Luis85/weg-manager/commit/182bc8d3e64de8036e6c35e3f57ebb3e9d21b96d",
+          "message": "feat(chat): add the guarded Windows pilot (#116)\n\nAdds a private Windows pilot with explicit review, preflight, one-shot consent and Markdown export.",
           "author": "Luis85",
-          "authored_at": "2026-12-03T12:27:05Z",
-          "committed_at": "2026-12-03T12:27:05Z"
+          "authored_at": "2026-12-03T22:34:07Z",
+          "committed_at": "2026-12-03T22:34:07Z"
         },
         "latest_release": {
           "id": 464821352,
@@ -3180,23 +3225,114 @@
         },
         "recent_events": [
           {
-            "id": "29017439672",
+            "id": "29096575420",
             "type": "PushEvent",
             "actor": "Luis85",
-            "created_at": "2026-12-02T11:08:07Z",
+            "created_at": "2026-12-02T20:00:18Z",
             "action": null,
-            "ref": "refs/heads/codex/pbi-32-local-first-help",
+            "ref": "refs/heads/codex/open-note-contracts",
             "ref_type": null,
-            "head": "e365ec0f500eccd61de60045302a4ed100fb5459",
+            "head": "1af449ff93a50d215c2182a5c42ea9d306554961",
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager",
             "title": null
           },
           {
-            "id": "22131561403",
+            "id": "29084814322",
+            "type": "DeleteEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-02T23:20:54Z",
+            "action": null,
+            "ref": "codex/offer-comparison",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "29082875623",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-02T22:59:26Z",
+            "action": null,
+            "ref": "codex/offer-comparison",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "22219520432",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-04T03:22:52Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7400012894",
+            "title": "Nightly mutation run failed"
+          },
+          {
+            "id": "29074106191",
+            "type": "DeleteEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-03T18:58:06Z",
+            "action": null,
+            "ref": "codex/contextual-area-hints",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "29071846706",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-03T18:40:39Z",
+            "action": null,
+            "ref": "refs/heads/codex/contextual-area-hints",
+            "ref_type": null,
+            "head": "33b8f53b50995b5bd7936f1923047339c185bd9f",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "29070383543",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-02T20:59:05Z",
+            "action": null,
+            "ref": "codex/reporting-and-agenda",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "29062234806",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-02T10:18:23Z",
+            "action": null,
+            "ref": "codex/pbi-32-local-first-help",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "22195565780",
             "type": "PullRequestEvent",
             "actor": "Luis85",
-            "created_at": "2026-12-03T12:27:06Z",
+            "created_at": "2026-12-03T22:34:08Z",
             "action": "merged",
             "ref": null,
             "ref_type": null,
@@ -3206,104 +3342,13 @@
             "title": null
           },
           {
-            "id": "22130733360",
+            "id": "22194012996",
             "type": "PullRequestEvent",
             "actor": "Luis85",
-            "created_at": "2026-12-03T12:18:31Z",
+            "created_at": "2026-12-03T22:18:18Z",
             "action": "opened",
             "ref": null,
             "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29016359976",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T10:59:52Z",
-            "action": null,
-            "ref": "codex/pbi-31-source-recovery",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29014949429",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T10:59:14Z",
-            "action": null,
-            "ref": "codex/pbi-30-workspace-restore",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29014042601",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T10:52:23Z",
-            "action": null,
-            "ref": "refs/heads/codex/pbi-32-local-first-help",
-            "ref_type": null,
-            "head": "20e25d15669efe2092a87ef470b32aa327dde687",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "22127123924",
-            "type": "PullRequestEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-03T11:39:40Z",
-            "action": "merged",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29008201642",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T10:59:50Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "5835ec41437353036aade6cd7d3e326f2330d918",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29006938514",
-            "type": "CreateEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T09:48:59Z",
-            "action": null,
-            "ref": "codex/pbi-30-workspace-restore",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "29003777183",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-12-02T09:24:18Z",
-            "action": null,
-            "ref": "codex/pbi-30-workspace-backup",
-            "ref_type": "branch",
             "head": null,
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager",
