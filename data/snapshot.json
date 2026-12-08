@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-07",
-  "captured_at": "2026-12-07T15:09:10.230Z",
-  "completed_at": "2026-12-07T15:09:55.163Z",
+  "snapshot_date": "2026-12-08",
+  "captured_at": "2026-12-08T04:59:23.286Z",
+  "completed_at": "2026-12-08T05:00:00.266Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -2252,6 +2252,19 @@
         },
         "recent_events": [
           {
+            "id": "22567590503",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-07T16:39:14Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7489005632",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "22451988446",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2361,19 +2374,6 @@
             "actor": "dependabot[bot]",
             "created_at": "2026-12-03T12:57:15Z",
             "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "22134407536",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-03T12:57:15Z",
-            "action": "labeled",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -2513,8 +2513,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-07T08:24:33Z",
-      "size_kb": 1101,
+      "pushed_at": "2026-12-07T15:09:56Z",
+      "size_kb": 1137,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2529,15 +2529,54 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "b619768a004bed17125ed059eb5d6f1c778ad1b0",
-          "url": "https://github.com/Luis85/project-diary/commit/b619768a004bed17125ed059eb5d6f1c778ad1b0",
-          "message": "chore(data): update GitHub diary 2026-12-06",
+          "sha": "d13a7a51625b485473713a8148b3b04e12a42c6b",
+          "url": "https://github.com/Luis85/project-diary/commit/d13a7a51625b485473713a8148b3b04e12a42c6b",
+          "message": "chore(data): update GitHub diary 2026-12-07",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-06T13:23:29Z",
-          "committed_at": "2026-12-06T13:23:29Z"
+          "authored_at": "2026-12-07T15:09:55Z",
+          "committed_at": "2026-12-07T15:09:55Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "29470171234",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-07T15:09:57Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "d13a7a51625b485473713a8148b3b04e12a42c6b",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
+          {
+            "id": "29464474426",
+            "type": "PushEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-07T08:15:57Z",
+            "action": null,
+            "ref": "refs/heads/dependabot/npm_and_yarn/development-dependencies-25a9e55eea",
+            "ref_type": null,
+            "head": "fae2e841e2bcf59c91125bcb4608cfb34bd71960",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
+          {
+            "id": "29438591315",
+            "type": "CreateEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-07T08:24:34Z",
+            "action": null,
+            "ref": "dependabot/github_actions/github-actions-321546ba53",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "22517248377",
             "type": "PullRequestEvent",
@@ -2625,45 +2664,6 @@
             "ref": "refs/heads/main",
             "ref_type": null,
             "head": "29b612008e6e8209ece295398466b468c508ec36",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "21705872526",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-30T08:17:58Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "21705870872",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-30T08:17:58Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "21705869507",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-30T08:17:58Z",
-            "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
             "commit_count": null,
             "url": "https://github.com/Luis85/project-diary",
             "title": null
