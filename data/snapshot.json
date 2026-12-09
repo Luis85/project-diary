@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-08",
-  "captured_at": "2026-12-08T04:59:23.286Z",
-  "completed_at": "2026-12-08T05:00:00.266Z",
+  "snapshot_date": "2026-12-09",
+  "captured_at": "2026-12-09T06:43:02.200Z",
+  "completed_at": "2026-12-09T06:43:40.958Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -1816,8 +1816,8 @@
       "disabled": false,
       "created_at": "2026-09-22T09:23:54Z",
       "updated_at": "2026-11-01T21:25:18Z",
-      "pushed_at": "2026-12-02T02:38:53Z",
-      "size_kb": 30406,
+      "pushed_at": "2026-12-09T02:38:13Z",
+      "size_kb": 30448,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -1827,7 +1827,7 @@
       "counts": {
         "stars": 0,
         "forks": 0,
-        "open_issues_and_pull_requests": 8
+        "open_issues_and_pull_requests": 9
       },
       "activity": {
         "status": "available",
@@ -1849,75 +1849,10 @@
         },
         "recent_events": [
           {
-            "id": "28989282680",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:54Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/projects/companion/minor-and-patch-e752a98eb4",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "28968263845",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:35:25Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/projects/resource-atlas/minor-and-patch-561f2ddc49",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "28953177330",
-            "type": "DeleteEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:35:12Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/projects/resource-atlas/minor-and-patch-24718a6c39",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "28935402253",
-            "type": "DeleteEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:37:43Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/projects/companion/minor-and-patch-188239115b",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "28935385272",
-            "type": "DeleteEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:37:29Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/minor-and-patch-c599b1c3b8",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "21949426421",
+            "id": "22767884301",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:55Z",
+            "created_at": "2026-12-09T02:38:15Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -1927,10 +1862,10 @@
             "title": null
           },
           {
-            "id": "21949425978",
+            "id": "22767883952",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:55Z",
+            "created_at": "2026-12-09T02:38:15Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -1940,10 +1875,23 @@
             "title": null
           },
           {
-            "id": "21949423487",
+            "id": "22767883237",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:55Z",
+            "created_at": "2026-12-09T02:38:14Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
+            "id": "22767882827",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:38:14Z",
             "action": "opened",
             "ref": null,
             "ref_type": null,
@@ -1953,10 +1901,10 @@
             "title": null
           },
           {
-            "id": "21949402743",
+            "id": "22767882801",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:38Z",
+            "created_at": "2026-12-09T02:38:14Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -1966,11 +1914,63 @@
             "title": null
           },
           {
-            "id": "21949402352",
+            "id": "22767832378",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-12-02T02:38:38Z",
+            "created_at": "2026-12-09T02:37:36Z",
             "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
+            "id": "22767832147",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:37:35Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
+            "id": "22767832087",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:37:36Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
+            "id": "22767831837",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:37:35Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
+            "id": "22767831733",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:37:35Z",
+            "action": "opened",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -2252,6 +2252,19 @@
         },
         "recent_events": [
           {
+            "id": "22719048784",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-08T18:19:33Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7526626198",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "22567590503",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2361,19 +2374,6 @@
             "actor": "dependabot[bot]",
             "created_at": "2026-12-03T12:57:15Z",
             "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "22134408888",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-03T12:57:15Z",
-            "action": "opened",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -2513,8 +2513,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-07T15:09:56Z",
-      "size_kb": 1137,
+      "pushed_at": "2026-12-08T05:00:01Z",
+      "size_kb": 1140,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2529,15 +2529,41 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "d13a7a51625b485473713a8148b3b04e12a42c6b",
-          "url": "https://github.com/Luis85/project-diary/commit/d13a7a51625b485473713a8148b3b04e12a42c6b",
-          "message": "chore(data): update GitHub diary 2026-12-07",
+          "sha": "53462b44eac67206e21c7b1fe88a9cb9ad186e00",
+          "url": "https://github.com/Luis85/project-diary/commit/53462b44eac67206e21c7b1fe88a9cb9ad186e00",
+          "message": "chore(data): update GitHub diary 2026-12-08",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-07T15:09:55Z",
-          "committed_at": "2026-12-07T15:09:55Z"
+          "authored_at": "2026-12-08T05:00:00Z",
+          "committed_at": "2026-12-08T05:00:00Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "29551712081",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-08T05:00:02Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "53462b44eac67206e21c7b1fe88a9cb9ad186e00",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
+          {
+            "id": "29507106077",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-06T13:23:32Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "b619768a004bed17125ed059eb5d6f1c778ad1b0",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "29470171234",
             "type": "PushEvent",
@@ -2638,32 +2664,6 @@
             "ref": null,
             "ref_type": null,
             "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "29304341240",
-            "type": "PushEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-04T08:56:38Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "29788ffcfad3d532b760854ba1982de81a745f0e",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "29084363755",
-            "type": "PushEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-03T12:34:22Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "29b612008e6e8209ece295398466b468c508ec36",
             "commit_count": null,
             "url": "https://github.com/Luis85/project-diary",
             "title": null
@@ -3284,6 +3284,19 @@
         },
         "recent_events": [
           {
+            "id": "22686380604",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-08T13:27:42Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7518447397",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "22536694814",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3399,19 +3412,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7436823058",
             "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "29206054072",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-05T07:35:38Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/runtime-8c5ff9ae0c",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
           }
         ]
       }
