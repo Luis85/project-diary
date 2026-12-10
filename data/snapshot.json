@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-09",
-  "captured_at": "2026-12-09T06:43:02.200Z",
-  "completed_at": "2026-12-09T06:43:40.958Z",
+  "snapshot_date": "2026-12-10",
+  "captured_at": "2026-12-10T00:52:27.468Z",
+  "completed_at": "2026-12-10T00:53:03.662Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -719,71 +719,6 @@
             "action": null,
             "ref": "dependabot/npm_and_yarn/lint-13d5bd0477",
             "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/coforge",
-            "title": null
-          },
-          {
-            "id": "26662620483",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-09T12:28:37Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/lint-6d5d6062bd",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/coforge",
-            "title": null
-          },
-          {
-            "id": "19555656770",
-            "type": "IssueCommentEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-09T12:28:22Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/coforge/pull/74#issuecomment-6740063071",
-            "title": "build(deps-dev): bump the lint group across 1 directory with 3 updates"
-          },
-          {
-            "id": "19551722561",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-09T12:28:37Z",
-            "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/coforge",
-            "title": null
-          },
-          {
-            "id": "19551721094",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-09T12:28:39Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/coforge",
-            "title": null
-          },
-          {
-            "id": "19551721031",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-09T12:28:39Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
             "head": null,
             "commit_count": null,
             "url": "https://github.com/Luis85/coforge",
@@ -1849,6 +1784,19 @@
         },
         "recent_events": [
           {
+            "id": "29615722631",
+            "type": "CreateEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-09T02:38:14Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/projects/companion/minor-and-patch-f8504e1be6",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/obsidian-plugin-shell",
+            "title": null
+          },
+          {
             "id": "22767884301",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
@@ -1958,19 +1906,6 @@
             "actor": "dependabot[bot]",
             "created_at": "2026-12-09T02:37:35Z",
             "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-plugin-shell",
-            "title": null
-          },
-          {
-            "id": "22767831733",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-09T02:37:35Z",
-            "action": "opened",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -2252,6 +2187,19 @@
         },
         "recent_events": [
           {
+            "id": "22870054318",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-09T19:57:06Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7563929215",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "22719048784",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2360,19 +2308,6 @@
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-03T12:57:43Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "22134411596",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-03T12:57:15Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -2513,8 +2448,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-08T05:00:01Z",
-      "size_kb": 1140,
+      "pushed_at": "2026-12-09T06:43:42Z",
+      "size_kb": 1178,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2529,12 +2464,12 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "53462b44eac67206e21c7b1fe88a9cb9ad186e00",
-          "url": "https://github.com/Luis85/project-diary/commit/53462b44eac67206e21c7b1fe88a9cb9ad186e00",
-          "message": "chore(data): update GitHub diary 2026-12-08",
+          "sha": "e3df3d53d96fa68b930b3783ffb51cb975fbb863",
+          "url": "https://github.com/Luis85/project-diary/commit/e3df3d53d96fa68b930b3783ffb51cb975fbb863",
+          "message": "chore(data): update GitHub diary 2026-12-09",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-08T05:00:00Z",
-          "committed_at": "2026-12-08T05:00:00Z"
+          "authored_at": "2026-12-09T06:43:41Z",
+          "committed_at": "2026-12-09T06:43:41Z"
         },
         "latest_release": null,
         "recent_events": [
@@ -3284,6 +3219,19 @@
         },
         "recent_events": [
           {
+            "id": "22835930958",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-09T15:06:10Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7555453494",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "22686380604",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3399,19 +3347,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager",
             "title": null
-          },
-          {
-            "id": "22365918189",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-05T10:57:10Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7436823058",
-            "title": "Nightly mutation run failed"
           }
         ]
       }
