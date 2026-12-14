@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-13",
-  "captured_at": "2026-12-13T01:58:55.730Z",
-  "completed_at": "2026-12-13T01:59:34.051Z",
+  "snapshot_date": "2026-12-14",
+  "captured_at": "2026-12-14T09:58:23.780Z",
+  "completed_at": "2026-12-14T09:59:02.059Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -801,34 +801,7 @@
           "committed_at": "2026-09-24T20:04:17Z"
         },
         "latest_release": null,
-        "recent_events": [
-          {
-            "id": "27070024732",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-12T00:25:27Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/development-tooling-1c6d2a6e45",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/describe",
-            "title": null
-          },
-          {
-            "id": "27050593615",
-            "type": "DeleteEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-12T00:25:11Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/development-tooling-52df317042",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/describe",
-            "title": null
-          }
-        ]
+        "recent_events": []
       }
     },
     {
@@ -2109,6 +2082,19 @@
         },
         "recent_events": [
           {
+            "id": "23318340571",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-13T21:04:39Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7680337669",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "23244226782",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2214,19 +2200,6 @@
           },
           {
             "id": "22962563711",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-10T12:56:46Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "22962562659",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-10T12:56:46Z",
@@ -2370,8 +2343,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-12T08:12:12Z",
-      "size_kb": 1222,
+      "pushed_at": "2026-12-14T08:23:47Z",
+      "size_kb": 235,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2386,15 +2359,28 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "ace69025402205eb2086db9742aca88f49aec105",
-          "url": "https://github.com/Luis85/project-diary/commit/ace69025402205eb2086db9742aca88f49aec105",
-          "message": "chore(data): update GitHub diary 2026-12-12",
+          "sha": "ad1297bff48934be823beed51be68972d63a1141",
+          "url": "https://github.com/Luis85/project-diary/commit/ad1297bff48934be823beed51be68972d63a1141",
+          "message": "chore(data): update GitHub diary 2026-12-13",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-12T08:12:11Z",
-          "committed_at": "2026-12-12T08:12:11Z"
+          "authored_at": "2026-12-13T01:59:34Z",
+          "committed_at": "2026-12-13T01:59:34Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "30100681093",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-13T01:59:36Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "ad1297bff48934be823beed51be68972d63a1141",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "29971997406",
             "type": "PushEvent",
@@ -2504,19 +2490,6 @@
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-07T08:24:35Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "22517246993",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-07T08:24:34Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -3141,6 +3114,32 @@
         },
         "recent_events": [
           {
+            "id": "23299858833",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-13T16:02:04Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7675536801",
+            "title": "Nightly mutation run failed"
+          },
+          {
+            "id": "29975539840",
+            "type": "CreateEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-12T07:33:51Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/runtime-f9c4731ece",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
             "id": "23226990906",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3243,32 +3242,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager/pull/117#issuecomment-7647365780",
             "title": "build: bump the dev-tooling group with 12 updates"
-          },
-          {
-            "id": "23196362109",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-12T07:33:52Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "23196361871",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-12T07:33:52Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
           }
         ]
       }
