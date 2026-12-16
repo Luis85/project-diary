@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-15",
-  "captured_at": "2026-12-15T07:37:12.452Z",
-  "completed_at": "2026-12-15T07:37:50.651Z",
+  "snapshot_date": "2026-12-16",
+  "captured_at": "2026-12-16T04:44:30.804Z",
+  "completed_at": "2026-12-16T04:45:04.621Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -353,45 +353,6 @@
             "actor": "mon2000x111-sketch",
             "created_at": "2026-11-16T02:39:58Z",
             "action": "started",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/backlog-view",
-            "title": null
-          },
-          {
-            "id": "20183222822",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-15T14:23:31Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/backlog-view",
-            "title": null
-          },
-          {
-            "id": "20183222626",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-15T14:23:31Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/backlog-view",
-            "title": null
-          },
-          {
-            "id": "20183220955",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-11-15T14:23:31Z",
-            "action": "opened",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -2082,6 +2043,19 @@
         },
         "recent_events": [
           {
+            "id": "23631223442",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-16T02:44:57Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7757305938",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "23459553608",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2187,19 +2161,6 @@
           },
           {
             "id": "22962564529",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-10T12:56:46Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "22962563805",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-10T12:56:46Z",
@@ -2343,8 +2304,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-14T09:59:03Z",
-      "size_kb": 238,
+      "pushed_at": "2026-12-15T07:37:51Z",
+      "size_kb": 275,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2359,15 +2320,41 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "8a34ce4976498e3c3418a2e8b22626478e147199",
-          "url": "https://github.com/Luis85/project-diary/commit/8a34ce4976498e3c3418a2e8b22626478e147199",
-          "message": "chore(data): update GitHub diary 2026-12-14",
+          "sha": "a163c2af45d81bb055af045ccf17255503fa5650",
+          "url": "https://github.com/Luis85/project-diary/commit/a163c2af45d81bb055af045ccf17255503fa5650",
+          "message": "chore(data): update GitHub diary 2026-12-15",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-14T09:59:02Z",
-          "committed_at": "2026-12-14T09:59:02Z"
+          "authored_at": "2026-12-15T07:37:50Z",
+          "committed_at": "2026-12-15T07:37:50Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "30268011266",
+            "type": "PushEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-14T08:15:03Z",
+            "action": null,
+            "ref": "refs/heads/dependabot/npm_and_yarn/development-dependencies-25a9e55eea",
+            "ref_type": null,
+            "head": "cbf5e3554d531401379884cf72991b36e1c1a962",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
+          {
+            "id": "30242445478",
+            "type": "PushEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-14T08:23:48Z",
+            "action": null,
+            "ref": "refs/heads/dependabot/github_actions/github-actions-321546ba53",
+            "ref_type": null,
+            "head": "2881f155abbb4ea23385fc21a51b8f6875f56183",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "30212543559",
             "type": "PushEvent",
@@ -2468,32 +2455,6 @@
             "ref": "refs/heads/dependabot/npm_and_yarn/development-dependencies-25a9e55eea",
             "ref_type": null,
             "head": "fae2e841e2bcf59c91125bcb4608cfb34bd71960",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "29438591315",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-07T08:24:34Z",
-            "action": null,
-            "ref": "dependabot/github_actions/github-actions-321546ba53",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "22517248377",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-07T08:24:36Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
             "commit_count": null,
             "url": "https://github.com/Luis85/project-diary",
             "title": null
@@ -3114,6 +3075,19 @@
         },
         "recent_events": [
           {
+            "id": "23604034375",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-15T21:50:50Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7751007699",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "23426760432",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3223,19 +3197,6 @@
             "actor": "dependabot[bot]",
             "created_at": "2026-12-12T07:35:42Z",
             "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "23196390257",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-12T07:31:37Z",
-            "action": "closed",
             "ref": null,
             "ref_type": null,
             "head": null,
