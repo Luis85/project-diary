@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-18",
-  "captured_at": "2026-12-18T01:28:32.569Z",
-  "completed_at": "2026-12-18T01:29:11.348Z",
+  "snapshot_date": "2026-12-19",
+  "captured_at": "2026-12-19T01:14:38.500Z",
+  "completed_at": "2026-12-19T01:15:15.156Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -2017,6 +2017,32 @@
         },
         "recent_events": [
           {
+            "id": "30570643745",
+            "type": "DeleteEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-17T12:55:28Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/dev-tooling-050e7a8269",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering",
+            "title": null
+          },
+          {
+            "id": "23972489347",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-18T13:22:02Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7841614653",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "30486366993",
             "type": "DeleteEvent",
             "actor": "dependabot[bot]",
@@ -2112,32 +2138,6 @@
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-17T12:56:25Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "23832341894",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-17T12:56:25Z",
-            "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "23832249190",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-17T12:55:36Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -2278,8 +2278,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-17T02:20:50Z",
-      "size_kb": 315,
+      "pushed_at": "2026-12-18T01:29:12Z",
+      "size_kb": 318,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2294,12 +2294,12 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "3ace79e5ae12da7daf5f2b82f97b5c35785a12fc",
-          "url": "https://github.com/Luis85/project-diary/commit/3ace79e5ae12da7daf5f2b82f97b5c35785a12fc",
-          "message": "chore(data): update GitHub diary 2026-12-17",
+          "sha": "c9ab1f119308a541ead28654da44cd69cbb157a4",
+          "url": "https://github.com/Luis85/project-diary/commit/c9ab1f119308a541ead28654da44cd69cbb157a4",
+          "message": "chore(data): update GitHub diary 2026-12-18",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-17T02:20:49Z",
-          "committed_at": "2026-12-17T02:20:49Z"
+          "authored_at": "2026-12-18T01:29:11Z",
+          "committed_at": "2026-12-18T01:29:11Z"
         },
         "latest_release": null,
         "recent_events": [
@@ -3049,6 +3049,19 @@
         },
         "recent_events": [
           {
+            "id": "23944235874",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-18T08:29:34Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7834981307",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "23804428603",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3154,19 +3167,6 @@
           },
           {
             "id": "23196450676",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-12T07:35:42Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "23196449959",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-12T07:35:42Z",
