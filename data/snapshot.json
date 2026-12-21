@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-20",
-  "captured_at": "2026-12-20T00:53:47.257Z",
-  "completed_at": "2026-12-20T00:54:19.646Z",
+  "snapshot_date": "2026-12-21",
+  "captured_at": "2026-12-21T01:13:44.495Z",
+  "completed_at": "2026-12-21T01:14:13.034Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -237,8 +237,8 @@
       "disabled": false,
       "created_at": "2026-07-30T19:56:01Z",
       "updated_at": "2026-11-16T02:39:59Z",
-      "pushed_at": "2026-11-29T14:23:58Z",
-      "size_kb": 20134,
+      "pushed_at": "2026-12-20T14:21:59Z",
+      "size_kb": 20294,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -248,7 +248,7 @@
       "counts": {
         "stars": 6,
         "forks": 1,
-        "open_issues_and_pull_requests": 2
+        "open_issues_and_pull_requests": 4
       },
       "activity": {
         "status": "available",
@@ -270,10 +270,10 @@
         },
         "recent_events": [
           {
-            "id": "21644507916",
+            "id": "24154491985",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-11-29T14:24:01Z",
+            "created_at": "2026-12-20T14:22:00Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -283,10 +283,10 @@
             "title": null
           },
           {
-            "id": "21644507716",
+            "id": "24154491823",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-11-29T14:24:01Z",
+            "created_at": "2026-12-20T14:22:00Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -296,10 +296,36 @@
             "title": null
           },
           {
-            "id": "21644506217",
+            "id": "24154491649",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-11-29T14:24:00Z",
+            "created_at": "2026-12-20T14:22:00Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
+          },
+          {
+            "id": "24154491571",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-20T14:22:00Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
+          },
+          {
+            "id": "24154491330",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-20T14:22:00Z",
             "action": "opened",
             "ref": null,
             "ref_type": null,
@@ -309,11 +335,11 @@
             "title": null
           },
           {
-            "id": "21644481158",
+            "id": "24154488484",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-11-29T14:21:56Z",
-            "action": "closed",
+            "created_at": "2026-12-20T14:21:57Z",
+            "action": "labeled",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -322,17 +348,56 @@
             "title": null
           },
           {
-            "id": "21644476758",
-            "type": "IssueCommentEvent",
+            "id": "24154488193",
+            "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
-            "created_at": "2026-11-29T14:23:27Z",
-            "action": "created",
+            "created_at": "2026-12-20T14:21:57Z",
+            "action": "labeled",
             "ref": null,
             "ref_type": null,
             "head": null,
             "commit_count": null,
-            "url": "https://github.com/Luis85/backlog-view/pull/291#issuecomment-7257265790",
-            "title": "build(deps-dev): Bump the dev-minor group across 1 directory with 9 updates"
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
+          },
+          {
+            "id": "24154487522",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-20T14:21:56Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
+          },
+          {
+            "id": "24154487240",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-20T14:21:56Z",
+            "action": "labeled",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
+          },
+          {
+            "id": "24154487058",
+            "type": "PullRequestEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-20T14:21:56Z",
+            "action": "opened",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/backlog-view",
+            "title": null
           }
         ]
       }
@@ -2004,6 +2069,19 @@
         },
         "recent_events": [
           {
+            "id": "24150625096",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-20T13:15:55Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-7887374570",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24075006713",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2112,19 +2190,6 @@
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-17T12:56:26Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "23832342404",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-17T12:56:25Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
@@ -2265,8 +2330,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-19T01:15:16Z",
-      "size_kb": 355,
+      "pushed_at": "2026-12-20T00:54:20Z",
+      "size_kb": 358,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2281,15 +2346,28 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "c2bec556a44378292e2beeac15b54132241224fe",
-          "url": "https://github.com/Luis85/project-diary/commit/c2bec556a44378292e2beeac15b54132241224fe",
-          "message": "chore(data): update GitHub diary 2026-12-19",
+          "sha": "33c7388b809620bf68c0ed0087e386e4ec046500",
+          "url": "https://github.com/Luis85/project-diary/commit/33c7388b809620bf68c0ed0087e386e4ec046500",
+          "message": "chore(data): update GitHub diary 2026-12-20",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-19T01:15:15Z",
-          "committed_at": "2026-12-19T01:15:15Z"
+          "authored_at": "2026-12-20T00:54:19Z",
+          "committed_at": "2026-12-20T00:54:19Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "30775080313",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-19T01:15:16Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "c2bec556a44378292e2beeac15b54132241224fe",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "30614831711",
             "type": "PushEvent",
@@ -2403,19 +2481,6 @@
             "ref": "refs/heads/main",
             "ref_type": null,
             "head": "53462b44eac67206e21c7b1fe88a9cb9ad186e00",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "29507106077",
-            "type": "PushEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-06T13:23:32Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "b619768a004bed17125ed059eb5d6f1c778ad1b0",
             "commit_count": null,
             "url": "https://github.com/Luis85/project-diary",
             "title": null
@@ -3036,6 +3101,45 @@
         },
         "recent_events": [
           {
+            "id": "30784247074",
+            "type": "DeleteEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-19T07:32:56Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/runtime-f9c4731ece",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "30747941296",
+            "type": "CreateEvent",
+            "actor": "dependabot[bot]",
+            "created_at": "2026-12-19T07:33:25Z",
+            "action": null,
+            "ref": "dependabot/npm_and_yarn/runtime-b552c3617b",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager",
+            "title": null
+          },
+          {
+            "id": "24134692603",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-20T08:13:03Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7883175371",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24060424062",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3125,45 +3229,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/weg-manager",
             "title": null
-          },
-          {
-            "id": "24058810751",
-            "type": "IssueCommentEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-19T07:32:53Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager/pull/120#issuecomment-7863188180",
-            "title": "build: bump the runtime group across 1 directory with 5 updates"
-          },
-          {
-            "id": "23944235874",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-18T08:29:34Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7834981307",
-            "title": "Nightly mutation run failed"
-          },
-          {
-            "id": "23804428603",
-            "type": "IssueCommentEvent",
-            "actor": "github-actions[bot]",
-            "created_at": "2026-12-17T08:36:09Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-7800183565",
-            "title": "Nightly mutation run failed"
           }
         ]
       }
