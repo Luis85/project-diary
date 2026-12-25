@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-24",
-  "captured_at": "2026-12-24T02:33:32.269Z",
-  "completed_at": "2026-12-24T02:34:03.088Z",
+  "snapshot_date": "2026-12-25",
+  "captured_at": "2026-12-25T02:30:48.014Z",
+  "completed_at": "2026-12-25T02:31:26.503Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -1435,123 +1435,6 @@
             "commit_count": null,
             "url": "https://github.com/Luis85/obsidian-git-graph",
             "title": null
-          },
-          {
-            "id": "28125208830",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:34:37Z",
-            "action": null,
-            "ref": "refs/heads/claude/magical-hamilton-x2lfe7",
-            "ref_type": null,
-            "head": "90895b697b73a2ee0dbb88e75cd9db7513ede47d",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28121819200",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:50:07Z",
-            "action": null,
-            "ref": "claude/file-mode-commit-switching-bb8c2f",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28120751291",
-            "type": "PushEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:38:21Z",
-            "action": null,
-            "ref": "refs/heads/main",
-            "ref_type": null,
-            "head": "4e104e2eaf1eab1dfab3fb34fdf54e3bd76f4a44",
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28119922299",
-            "type": "CreateEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:29:41Z",
-            "action": null,
-            "ref": "claude/magical-hamilton-x2lfe7",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28119528531",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:50:08Z",
-            "action": null,
-            "ref": "feat/file-history",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28089267915",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:50:16Z",
-            "action": null,
-            "ref": "feat/git-graph",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "28089259301",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:50:09Z",
-            "action": null,
-            "ref": "polish/review-feedback",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          },
-          {
-            "id": "21071208524",
-            "type": "IssuesEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:43:07Z",
-            "action": "closed",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph/issues/7",
-            "title": "[License] layout.ts is a port of a project whose license forbids distributing derivative works"
-          },
-          {
-            "id": "21071205755",
-            "type": "IssueCommentEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:43:03Z",
-            "action": "created",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph/issues/7#issuecomment-7117283499",
-            "title": "[License] layout.ts is a port of a project whose license forbids distributing derivative works"
           }
         ]
       }
@@ -2055,6 +1938,19 @@
         },
         "recent_events": [
           {
+            "id": "24740390784",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-24T13:55:36Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-8035209199",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24583930259",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2165,19 +2061,6 @@
             "created_at": "2026-12-17T12:55:36Z",
             "action": null,
             "ref": "dependabot/npm_and_yarn/runtime-4645aa62dc",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "30461485706",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-17T12:56:25Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/dev-tooling-edb9bbebf3",
             "ref_type": "branch",
             "head": null,
             "commit_count": null,
@@ -2316,8 +2199,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-23T02:16:02Z",
-      "size_kb": 435,
+      "pushed_at": "2026-12-24T02:34:04Z",
+      "size_kb": 438,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2332,15 +2215,28 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "1fc5b1047a2ec64ecc0127844cc21fd5e7004e81",
-          "url": "https://github.com/Luis85/project-diary/commit/1fc5b1047a2ec64ecc0127844cc21fd5e7004e81",
-          "message": "chore(data): update GitHub diary 2026-12-23",
+          "sha": "4a28b7d0b2004a42a3566bbe8d082013642f03bc",
+          "url": "https://github.com/Luis85/project-diary/commit/4a28b7d0b2004a42a3566bbe8d082013642f03bc",
+          "message": "chore(data): update GitHub diary 2026-12-24",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-23T02:16:01Z",
-          "committed_at": "2026-12-23T02:16:01Z"
+          "authored_at": "2026-12-24T02:34:03Z",
+          "committed_at": "2026-12-24T02:34:03Z"
         },
         "latest_release": null,
         "recent_events": [
+          {
+            "id": "31136853329",
+            "type": "PushEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-23T02:16:03Z",
+            "action": null,
+            "ref": "refs/heads/main",
+            "ref_type": null,
+            "head": "1fc5b1047a2ec64ecc0127844cc21fd5e7004e81",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/project-diary",
+            "title": null
+          },
           {
             "id": "31066810234",
             "type": "PushEvent",
@@ -2451,19 +2347,6 @@
             "actor": "dependabot[bot]",
             "created_at": "2026-12-21T08:14:49Z",
             "action": "opened",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/project-diary",
-            "title": null
-          },
-          {
-            "id": "24224127610",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-21T08:13:53Z",
-            "action": "closed",
             "ref": null,
             "ref_type": null,
             "head": null,
@@ -3087,6 +2970,19 @@
         },
         "recent_events": [
           {
+            "id": "24709524415",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-24T09:02:09Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-8027466313",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24547788111",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3195,19 +3091,6 @@
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-19T07:33:26Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "24058838334",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-19T07:33:25Z",
             "action": "labeled",
             "ref": null,
             "ref_type": null,
