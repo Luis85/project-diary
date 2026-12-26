@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-25",
-  "captured_at": "2026-12-25T02:30:48.014Z",
-  "completed_at": "2026-12-25T02:31:26.503Z",
+  "snapshot_date": "2026-12-26",
+  "captured_at": "2026-12-26T02:17:53.695Z",
+  "completed_at": "2026-12-26T02:18:30.223Z",
   "owner": "Luis85",
   "source": {
     "provider": "github",
@@ -13,8 +13,184 @@
     "events_per_repository": 10,
     "events_are_complete_history": false
   },
-  "repository_count": 46,
+  "repository_count": 47,
   "repositories": [
+    {
+      "id": 1511228405,
+      "node_id": "R_kgDOWhOD9Q",
+      "name": "Minimap-Fork",
+      "full_name": "Luis85/Minimap-Fork",
+      "owner": "Luis85",
+      "url": "https://github.com/Luis85/Minimap-Fork",
+      "about": null,
+      "website": null,
+      "topics": [],
+      "language": null,
+      "default_branch": "main",
+      "visibility": "public",
+      "fork": true,
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-12-25T10:08:49Z",
+      "updated_at": "2026-12-25T10:14:02Z",
+      "pushed_at": "2026-12-26T02:15:27Z",
+      "size_kb": 166164,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "counts": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues_and_pull_requests": 3
+      },
+      "activity": {
+        "status": "available",
+        "latest_commit": {
+          "sha": "bd8fa8bdc17e7f599ba6ed7dea87dfafa5b3bed2",
+          "url": "https://github.com/Luis85/Minimap-Fork/commit/bd8fa8bdc17e7f599ba6ed7dea87dfafa5b3bed2",
+          "message": "Merge pull request #352 from MichaelKayos/feature/inbox-alltag\n\nInbox: hängende Aufträge, Bündeln, Bedienung und Codex",
+          "author": "Luis85",
+          "authored_at": "2026-12-25T09:20:06Z",
+          "committed_at": "2026-12-25T09:20:06Z"
+        },
+        "latest_release": null,
+        "recent_events": [
+          {
+            "id": "31317376834",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T18:31:10Z",
+            "action": null,
+            "ref": "pr-369/befunde-notstopp",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31317328920",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T12:50:19Z",
+            "action": null,
+            "ref": "refs/heads/idea/skill-editor",
+            "ref_type": null,
+            "head": "bcc9c58dab5e8b6fc7f1081e029ba2771426118e",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31317032648",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T21:48:57Z",
+            "action": null,
+            "ref": "pr-369/entscheidungen-295",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316912765",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T13:08:42Z",
+            "action": null,
+            "ref": "refs/heads/pr-369/factory-skill",
+            "ref_type": null,
+            "head": "e7885d0652cb1409b0de23a5f90b505ba94bace7",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316766787",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T13:07:31Z",
+            "action": null,
+            "ref": "pr-369/befunde-ecs-hilfe",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316753263",
+            "type": "CreateEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T18:25:17Z",
+            "action": null,
+            "ref": "pr-369/agenten-zugriff-35",
+            "ref_type": "branch",
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316752052",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T18:25:16Z",
+            "action": null,
+            "ref": "refs/heads/pr-369/agenten-zugriff-36",
+            "ref_type": null,
+            "head": "a167a07dc40ce7b85dc10a60644cf45852158f61",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316513109",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T16:57:36Z",
+            "action": null,
+            "ref": "refs/heads/pr-369/release",
+            "ref_type": null,
+            "head": "6e3a9822e737fae51de4cc15d1cfff1d31a81ba7",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316458436",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T16:57:14Z",
+            "action": null,
+            "ref": "refs/heads/pr-369/reviews",
+            "ref_type": null,
+            "head": "531f1d6dc6f86bc104515cda85e75b30151ae81a",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          },
+          {
+            "id": "31316357103",
+            "type": "PushEvent",
+            "actor": "Luis85",
+            "created_at": "2026-12-25T13:04:07Z",
+            "action": null,
+            "ref": "refs/heads/pr-369/reviews",
+            "ref_type": null,
+            "head": "71712be40a5757cf080b8f04b075e6c9868a45c7",
+            "commit_count": null,
+            "url": "https://github.com/Luis85/Minimap-Fork",
+            "title": null
+          }
+        ]
+      }
+    },
     {
       "id": 1043167225,
       "node_id": "R_kgDOPi13-Q",
@@ -1422,21 +1598,7 @@
           "created_at": "2026-11-23T23:38:19Z",
           "published_at": "2026-11-23T23:42:29Z"
         },
-        "recent_events": [
-          {
-            "id": "28204943179",
-            "type": "DeleteEvent",
-            "actor": "Luis85",
-            "created_at": "2026-11-23T23:50:11Z",
-            "action": null,
-            "ref": "release/0.2.0",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/obsidian-git-graph",
-            "title": null
-          }
-        ]
+        "recent_events": []
       }
     },
     {
@@ -1938,6 +2100,19 @@
         },
         "recent_events": [
           {
+            "id": "24862112381",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-25T14:05:06Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/product-engineering/issues/4#issuecomment-8068240651",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24740390784",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -2048,19 +2223,6 @@
             "created_at": "2026-12-17T12:54:57Z",
             "action": null,
             "ref": "dependabot/npm_and_yarn/runtime-103c21431b",
-            "ref_type": "branch",
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/product-engineering",
-            "title": null
-          },
-          {
-            "id": "30470245586",
-            "type": "CreateEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-17T12:55:36Z",
-            "action": null,
-            "ref": "dependabot/npm_and_yarn/runtime-4645aa62dc",
             "ref_type": "branch",
             "head": null,
             "commit_count": null,
@@ -2199,8 +2361,8 @@
       "disabled": false,
       "created_at": "2026-10-25T14:52:04Z",
       "updated_at": "2026-11-12T13:38:55Z",
-      "pushed_at": "2026-12-24T02:34:04Z",
-      "size_kb": 438,
+      "pushed_at": "2026-12-25T02:31:27Z",
+      "size_kb": 474,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -2215,12 +2377,12 @@
       "activity": {
         "status": "available",
         "latest_commit": {
-          "sha": "4a28b7d0b2004a42a3566bbe8d082013642f03bc",
-          "url": "https://github.com/Luis85/project-diary/commit/4a28b7d0b2004a42a3566bbe8d082013642f03bc",
-          "message": "chore(data): update GitHub diary 2026-12-24",
+          "sha": "8ac79be58f3beccf35f9efa27037d504d6c1750a",
+          "url": "https://github.com/Luis85/project-diary/commit/8ac79be58f3beccf35f9efa27037d504d6c1750a",
+          "message": "chore(data): update GitHub diary 2026-12-25",
           "author": "github-actions[bot]",
-          "authored_at": "2026-12-24T02:34:03Z",
-          "committed_at": "2026-12-24T02:34:03Z"
+          "authored_at": "2026-12-25T02:31:26Z",
+          "committed_at": "2026-12-25T02:31:26Z"
         },
         "latest_release": null,
         "recent_events": [
@@ -2970,6 +3132,19 @@
         },
         "recent_events": [
           {
+            "id": "24840223472",
+            "type": "IssueCommentEvent",
+            "actor": "github-actions[bot]",
+            "created_at": "2026-12-25T09:12:10Z",
+            "action": "created",
+            "ref": null,
+            "ref_type": null,
+            "head": null,
+            "commit_count": null,
+            "url": "https://github.com/Luis85/weg-manager/issues/69#issuecomment-8061938748",
+            "title": "Nightly mutation run failed"
+          },
+          {
             "id": "24709524415",
             "type": "IssueCommentEvent",
             "actor": "github-actions[bot]",
@@ -3075,19 +3250,6 @@
           },
           {
             "id": "24058839212",
-            "type": "PullRequestEvent",
-            "actor": "dependabot[bot]",
-            "created_at": "2026-12-19T07:33:26Z",
-            "action": "labeled",
-            "ref": null,
-            "ref_type": null,
-            "head": null,
-            "commit_count": null,
-            "url": "https://github.com/Luis85/weg-manager",
-            "title": null
-          },
-          {
-            "id": "24058839016",
             "type": "PullRequestEvent",
             "actor": "dependabot[bot]",
             "created_at": "2026-12-19T07:33:26Z",
